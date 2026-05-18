@@ -25,7 +25,7 @@ Welcome to the **Cosmic War** official wiki! This page contains the full, detail
 
 **Core Goals:**
 1. **Active Politics:** Make galaxy politics feel dynamic and alive instead of static.
-2. **Sustained Cycles:** Produce meaningful war and cooling cycles over long campaign sessions.
+2. **Sustained Cycles:** Produce meaningful war and cooling cycles over long campaign sessions via scripts properly attached to the global `Galaxy` loop.
 3. **Player Visibility:** Surface war-state consequences directly to players via news broadcasts, bounties, and sanctions pressure.
 4. **Configurability:** Remain highly configurable and server-operator friendly through the Mod Configuration Menu (MCM).
 5. **Safe Compatibility:** Preserve ecosystem compatibility by favoring non-invasive wrappers and safety guards over hard overwrites.
@@ -237,8 +237,9 @@ Requires the **Mod Configuration Menu (MCM)**.
 <summary><b>Click to expand details</b></summary>
 
 Recent iterations include:
-- Safer startup behavior during early server lifecycles.
-- Callable guards around faction-fetch paths.
+- Safer startup behavior during early server lifecycles by waiting for the **Cosmic Vault** `factions_ready` flag before running simulation steps.
+- Absolute abandonment of expensive `Galaxy():getFactions()` loops in favor of the performant, shared Cosmic Vault index cache (`Server():getValue("factions")`).
+- Corrected global simulation attachment (`galaxy/init.lua` instead of `server/init.lua`).
 - Defensive checks in background loops.
 
 **Gameplay/Ops Impact:**
@@ -268,12 +269,35 @@ Command prediction hooks in simulation scripts (e.g., trade, scout, travel, refi
 - Baseline behavior is safely preserved when bridge toggles are disabled.
 </details>
 
+### 13) Dynamic War Contracts (Missions)
+<details>
+<summary><b>Click to expand details</b></summary>
+
+**Primary files:**
+- `data/scripts/entity/bulletinboard.lua`
+- `data/scripts/player/missions/cw_interception.lua`
+- `data/scripts/player/missions/cw_breakthrough.lua`
+- `data/scripts/player/missions/cw_frontlinesiege.lua`
+- `data/scripts/player/missions/cw_highvaluedefection.lua`
+- `data/scripts/player/missions/cw_decapitationstrike.lua`
+
+**What it does:**
+Injects custom, highly-scaled combat missions directly into station Bulletin Boards based on the current macro-level **War Heat** between the station's owner and their rival faction.
+
+**Available Contracts:**
+- **War Heat > 0.45:** *Interception* (Destroy enemy supply convoy) & *Breakthrough* (Defend allied supply convoy).
+- **War Heat > 0.60:** *Frontline Siege* (Assault a dynamically scaled enemy Forward Operating Base).
+- **War Heat > 0.80:** *High-Value Extraction* (Holdout survival while an enemy defector charges their hyperdrive).
+- **War Heat = 1.00:** *Decapitation Strike* (Ultra-hard Flagship Boss. Destroying it forces an immediate ceasefire).
+</details>
+
 ---
 
 ## Server & Performance Guidelines
 
 ### Multiplayer / Dedicated Server Behavior
 - Avorion's simulation is server-authoritative. **Cosmic War** logic is predominantly server-side with synchronization-aware behavior implemented where needed.
+- Global background loops (like news, sanctions, and ceasefires) are strictly attached to the `Galaxy()` component to ensure proper headless execution.
 - In mixed mod stacks, maintain consistent configuration and load order. Validate logs at startup to catch any issues early.
 
 ### Performance & Safety Notes
@@ -288,6 +312,7 @@ Command prediction hooks in simulation scripts (e.g., trade, scout, travel, refi
 ### Required Mods
 - Avorion
 - **Mod Configuration Menu (MCM)**
+- **Cosmic Vault** (Provides the underlying faction index API and shared data contracts).
 
 ### Compatibility Intent
 - Built to seamlessly coexist with **Cosmic Overhaul**.
