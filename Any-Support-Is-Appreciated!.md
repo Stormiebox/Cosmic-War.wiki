@@ -1,0 +1,2 @@
+###### *The Cosmic Series is actively developed to bring thoughtful, optimized life to the Avorion universe.*
+###### *If you enjoy the mod, consider [supporting my work on Ko-Fi](https://ko-fi.com/stormboxoriginal) or leaving a rating on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3727544356).*
