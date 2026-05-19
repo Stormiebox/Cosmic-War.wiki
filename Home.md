@@ -1,1 +1,17 @@
-Welcome to the Cosmic-War wiki!
+# Welcome to the Cosmic War Wiki
+
+Welcome to the official documentation for **Cosmic War**! 
+
+Because Steam Workshop descriptions have strict character limits, this Wiki serves as the central hub for all the deep-dive technical details, mechanical breakdowns, and architectural rules for the mod. Whether you are looking to understand exactly how Sector War Pressure naturally escalates, or just want a full list of the new Dynamic War Contracts and Flashpoint Events, you are in the right place.
+
+### 📖 Wiki Contents
+
+* **[Features & Enhancements](https://github.com/Stormiebox/Cosmic-War/wiki/Features-and-Enhancements):** The complete, unabridged breakdown of the layered simulation model, from AI faction seeding to dynamic bounties and ceasefires.
+* **[Installation & Compatibility](https://github.com/Stormiebox/Cosmic-War):** Guidelines on dependencies, load orders, and server performance (Redirects to the main repository page).
+* **[Steam Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3727544356):** Head back to Steam to subscribe, read user discussions, or report bugs. 
+
+---
+### About the Mod
+Cosmic War is a living, persistent AI faction politics and dynamic war-state simulation module. It was born from a fascination with how societies and politics evolve. Instead of a static galaxy waiting for the player to act, this mod brings the universe to life—creating natural cycles of escalating tension, full-blown galactic warfare, and fragile ceasefires. 
+
+*If you encounter bugs or have feature requests, please use the discussion threads on the Steam Workshop page or open an Issue right here on GitHub!*
