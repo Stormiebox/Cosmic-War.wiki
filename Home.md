@@ -17,4 +17,4 @@ Cosmic War is a living, persistent AI faction politics and dynamic war-state sim
 *If you encounter bugs or have feature requests, please use the discussion threads on the Steam Workshop page or open an Issue right here on GitHub!*
 
 ---
-###### *The Cosmic Series is actively developed to bring thoughtful, optimized life to the Avorion universe. If you enjoy the mod, consider [supporting my work on Ko-Fi](https://ko-fi.com/stormboxoriginal) or leaving a rating on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3727544356).*
+###### *The Cosmic Series is actively developed to bring thoughtful, optimized life to the Avorion universe. If you enjoy the mod, consider [supporting my work on Ko-Fi](https://ko-fi.com/stormboxoriginal) or leaving a rating on the [Steam Workshop Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2853094603).*
