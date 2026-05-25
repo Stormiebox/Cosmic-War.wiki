@@ -1,7 +1,5 @@
 # Cosmic War - Detailed Features
 
-<img width="1200" height="400" alt="GitHubWiki_CW_Thumb" src="https://github.com/user-attachments/assets/a03e2aee-b9a1-4762-a914-b58973ab01ac" />
-
 Welcome to the **Cosmic War** official wiki! This page contains the full, detailed documentation for the faction-conflict simulation module in the **Cosmic** mod series.
 
 **Cosmic War** is designed to:
