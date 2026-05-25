@@ -1,3 +1,5 @@
+<img width="1200" height="400" alt="GitHubWiki_CW_Thumb" src="https://github.com/user-attachments/assets/1dde1445-fa8c-404a-ac40-1c0a276a67e5" />
+
 # Welcome to the Cosmic War Wiki
 
 Welcome to the official documentation for **Cosmic War**! 
@@ -6,6 +8,7 @@ Because Steam Workshop descriptions have strict character limits, this Wiki serv
 
 ### 📖 Wiki Contents
 
+* **[Player's Guide: A Living Conflict](https://github.com/Stormiebox/Cosmic-War/wiki/Players-Guide-A-Living-Conflict):** A plain-English breakdown of how the "War Heat" system works and how it transforms vanilla faction conflicts. Start here!
 * **[Features & Enhancements](https://github.com/Stormiebox/Cosmic-War/wiki/Features-and-Enhancements):** The complete, unabridged breakdown of the layered simulation model, from AI faction seeding to dynamic bounties and ceasefires.
 * **[Installation & Compatibility](https://github.com/Stormiebox/Cosmic-War):** Guidelines on dependencies, load orders, and server performance (Redirects to the main repository page).
 * **[Steam Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3727544356):** Head back to Steam to subscribe, read user discussions, or report bugs. 
