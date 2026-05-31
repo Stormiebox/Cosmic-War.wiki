@@ -1,4 +1,4 @@
-<img width="1200" height="400" alt="GitHubWiki_CW_Thumb" src="https://github.com/user-attachments/assets/1dde1445-fa8c-404a-ac40-1c0a276a67e5" />
+<img width="1200" height="400" alt="GitHubWiki_CW_Thumb2" src="https://github.com/user-attachments/assets/28a128cf-157c-435a-8e60-8023dd8b7fad" />
 
 # Welcome to the Cosmic War Wiki
 
