@@ -1,83 +1,137 @@
-# Cosmic War: A Player's Guide to a Living Conflict
+# ⚔️ 🌌 Cosmic War - Detailed Mechanics
 
-In the vast universe of Avorion, empires rise and fall, but have you ever felt like the wars between them lack impact? **Cosmic War** was built to change that by transforming the static, unpredictable faction battles of the base game into a deeply simulated, escalating geopolitical sandbox.
-
-Here is a plain-English breakdown of exactly how Cosmic War works behind the scenes, and how it differs from the base game.
+Welcome to the **Cosmic War** official player guide! This page covers War Heat, Diplomacy, Mercenary Contracts, and Dreadnought Invasions.
 
 ---
 
-## The Vanilla Way: Static "On or Off" Wars
-
-To understand why Cosmic War is special, you first need to understand how the base game handles faction conflicts.
-
-In vanilla Avorion, diplomacy is very simple. Two factions either like each other, or they don't. If their relations drop low enough, a switch flips from "Peace" to "War." Once that switch flips, their ships might occasionally shoot at each other if they happen to spawn in the same sector.
-
-> **The Limitation: Zero Depth and No Consequences**
->
-> * Wars never naturally end unless the random number generator randomly decides to improve their relations.
-> * There is no buildup or escalation.
-> * Wars have no effect on the economy.
-> * You, the player, rarely even know a war is happening unless you physically watch two ships shooting each other.
-
-## The Cosmic Way: The "War Heat" System
-
-Cosmic War completely replaces this binary switch with a highly advanced, sliding scale called **War Heat**. Instead of just "War" or "Peace," tensions simmer, boil, and eventually explode.
-
-Every faction in the galaxy is secretly assigned a personality when they are generated:
-
-* **War Bias:** Are they aggressive conquerors or peaceful traders?
-* **Diplomatic Polarity:** Are they forgiving and willing to negotiate, or are they mistrustful and hold grudges?
-
-As relations deteriorate between two rival factions, the **War Heat** scale rises from `0` to `100`. The entire galaxy reacts to this number in real-time.
-
-### 1. Living Politics & Consequences
-
-Because of these hidden personalities, politics constantly drift. A highly aggressive faction might bully their neighbors, driving up War Heat.
-
-* **Diplomatic Sanctions:** As War Heat rises, factions actively embargo and sanction each other. You will see factions physically losing millions of credits as their economies bleed from the war effort.
-* **War Bounties:** Factions will post massive, time-sensitive bounties on their rivals. Destroying any ship or station belonging to the targeted faction will instantly cash in the bounty directly to your bank account, clear the contract, and broadcast your success on the Galactic News network! (Stations pay out 5x the reward!).
-* **The News Network:** You don't have to guess who is fighting anymore. The Cosmic War News Network will actively broadcast strategic alerts to your chat window, letting you know exactly when relations deteriorate and where the hotspots are.
-* **Ambient Radio Chatter:** Civilian, military, and freighter ships will now broadcast thematic radio chatter as you explore, reflecting the state of galactic politics, blockades, and the broader Cosmic ecosystem.
-* **Détente & Ceasefires:** Unlike vanilla, wars in Cosmic War can naturally end. If frontline commanders suffer enough losses, or if relations slowly recover, factions will sign ceasefires and return to peace.
-
-### 2. Dynamic War Contracts
-
-In vanilla Avorion, military missions are mostly "Go here, kill pirates." Cosmic War directly injects highly-scaled **War Contracts** into station Bulletin Boards that perfectly match the current War Heat:
-
-* **Low Heat (Cold War):** Factions will hire you for *Force Recon* to scan covert enemy listening posts, or to intercept shady *Black Market Arms Deals*.
-* **Medium Heat (Escalation):** The gloves come off. You will be hired for *Border Skirmishes* to eliminate patrols, *Resource Sabotage* to cripple enemy mining operations, or to escort allied supply convoys breaking through enemy blockades.
-* **Maximum Heat (Total War):** Command will authorize *Frontline Sieges* against heavily fortified Forward Operating Bases, or *High-Value Extractions* to rescue defecting enemy officers.
-* **The Climax:** If War Heat hits 100%, you will be offered a *Decapitation Strike*. You must hunt down and destroy an astronomically scaled Enemy Flagship Dreadnought. If you succeed, the enemy fleet breaks, and the two factions immediately sign a ceasefire.
-
-### 3. Deep Space Flashpoints
-
-Cosmic War doesn't just wait for you to take a mission. As you explore the galaxy, the war will find *you*. If you jump into an empty or border sector, you might stumble directly into a **Dynamic Flashpoint** based on local tensions (which are then automatically broadcast across the Galactic News Network):
-
-* **Refugee Convoys:** You might intercept a civilian convoy with damaged hyperdrives begging for help while a ruthless hunter fleet closes in.
-* **Diplomatic Sabotage:** You might find a Peace Envoy under heavy fire from hardliner extremists trying to prevent a ceasefire.
-* **Fleet Clashes:** In highly volatile sectors, you might hear a warning siren right before a massive, multi-ship invasion fleet drops out of hyperspace to assault the sector you are currently in.
-* **Stranded Flagships:** You might stumble across a heavily damaged enemy Dreadnought drifting in space. Do you destroy it, or do you flee before its repair fleet arrives?
-
-### 4. The Galactic Politics Tab
-
-In vanilla Avorion, you have no way to know who is fighting who unless you memorize chat messages or stumble into a warzone. Cosmic War introduces a brand-new **Galactic Politics Tab** directly into your Player Window.
-
-* **Real-Time Intelligence:** See a live, color-coded list of every active war, ceasefire, and bounty across the entire galaxy.
-* **Interactive Filtering:** Sort the list by "War Heat" to find the most explosive warzones, or filter for "Active Bounties" if you want to make some quick credits as a mercenary.
-* **Strategic Tooltips:** Hover over any conflict to reveal hidden AI personalities (like Aggressive or Peaceful) and the exact credit payout for active war bounties.
-* **Immersive Diplomacy:** Instantly see how you stand with fighting factions, helping you decide whether to intervene and save your allies, or sit back and watch your enemies destroy each other.
+## 📑 Table of Contents
+- ⚔️ War Heat System
+- 🎭 Dynamic Faction Traits
+- 🎖️ Mercenary Contracts
+- 🛡️ Dreadnought Invasions
+- 🌐 Galactic Politics
+- 🌌 Cosmic Vault Synergy
 
 ---
 
-### Cross-Mod Synergy
+## ⚔️ War Heat System
+<details>
+<summary><b>Click to expand</b></summary>
 
-Cosmic War is designed to be fully standalone, but it is deeply aware of its sister mods in the Cosmic Series. If you install them alongside Cosmic War, the ecosystem wakes up:
+Factions are no longer static. They actively build tension with their neighbors.
 
-- **War Profiteering:** Wars naturally consume military stock (Ammunition, Medical Supplies) from local stations. If you install **Cosmic Overhaul**, the resulting local shortages trigger massive hazard-pay multipliers for Smugglers and Merchants, turning wars into the most lucrative trade zones in the galaxy.
-- **Wreckage Fields:** High-heat fleet clashes leave behind massive capital ship graveyards. If you have **Cosmic Overhaul** installed, your Scavengers can loot these fresh battlefields for rare, highly-valuable Black Boxes.
-- **Blockades & News Reports:** Hostile military fleets will blockade jump-gates. If you have **Cosmic Chronicles** installed, these blockades, wartime shortages, and graveyard discoveries are automatically broadcast across the galactic news network to warn (or entice) players.
-- **Elite Headhunters:** If you earn too much infamy with a warring faction (relations <= -80000), they will dispatch elite Headhunter fleets to hunt you down. If you have **Cosmic Starfall** installed, these assassins will spawn equipped with devastating heavy subsystems specifically designed to counter late-game player builds.
+### ⚙️ Mechanics
+- Every faction has a "War Heat" meter with bordering factions.
+- Border skirmishes, intercepted traders, and differing traits (Aggressive vs Peaceful) passively increase War Heat over time.
+- Once War Heat reaches 100%, a formal Declaration of War is broadcast on the Galactic News Network.
+- Warring factions will actively dispatch fleets to destroy each other's stations and claim territory.
+</details>
 
-### Summary
+## 🎭 Dynamic Faction Traits
+<details>
+<summary><b>Click to expand</b></summary>
 
-**Cosmic War** gives factions a memory, a personality, and a real geopolitical presence. It ensures that no two playthroughs are the same, and that the galaxy is always moving, shifting, and escalating around you!
+Factions are no longer generic entities; they now spawn with distinct **Custom Traits** that drastically alter their behavior, diplomacy, and the background simulation! You can view a faction's traits by hovering over them in the Diplomacy UI.
+
+### ⚙️ Mechanics
+- **Warmonger / Pacifist / Isolationist / Opportunist:** Standard behavioral traits that dictate how aggressively they build War Heat or seek ceasefires.
+- **Imperialist:** These factions aggressively expand their borders! You will often see them claiming empty or uncharted sectors and constructing new outposts.
+- **Entrenched:** Rather than expanding outward, these factions heavily fortify their core territory, continuously building dense networks of defensive stations near their home sector.
+- **Vengeful:** Do not anger them! If you or an AI faction go to war with a Vengeful empire, their pride prevents them from accepting ceasefires—wars are fought to the bitter end.
+- **Mercantile:** Profit is paramount. If you sign a Mercenary Contract to fight *for* a Mercantile faction, they will gladly pay you **3x the standard bounty payout** for every enemy ship and station you destroy. Same effect applies to War Contracts!
+- **Xenophobic:** Extremely dangerous. They experience a continuous, severe degradation in relations with all known neighbors, rendering alliances impossible and guaranteeing eventual unprovoked wars.
+</details>
+
+## 🎖️ Mercenary Contracts
+<details>
+<summary><b>Click to expand</b></summary>
+
+Profit from the chaos by signing up as a mercenary.
+
+### ⚙️ Mechanics
+- Check the Bulletin Board in any warring faction's territory to find Mercenary Contracts.
+- **Defensive Contracts:** Protect a sector from an incoming invasion fleet.
+- **Offensive Contracts:** Join an invasion fleet and assist in destroying an enemy station.
+- **Assassination:** Hunt down specific enemy commanders behind enemy lines.
+- Completing contracts pays massive bounties and significantly boosts your reputation with the hiring faction (while devastating your reputation with the target).
+</details>
+
+## 🛡️ Dreadnought Invasions
+<details>
+<summary><b>Click to expand</b></summary>
+
+During an active war, factions will launch massive invasion fleets. These fleets mathematically scale their size to exactly match **100%** of the defensive strength of the target sector!
+
+### ⚔️ Combat Mechanics
+- **Electronic Warfare (Shield Jammer):** When an invasion drops into a sector, there is a 50% chance they activate an EMP. If you see the yellow warning text, **ALL** defending shields (including yours!) are pinned to 0 durability for 20 seconds. Survive the ambush!
+- **Siege Dreadnoughts:** Invasions are spearheaded by **Dreadnoughts**, colossal capital ships spawned with a massive 5x multiplier to their shields to tank station point-defense arrays.
+- **Cinematic Battlefield HUD:** While in an actively contested sector, your screen will display a cinematic 100% split Blue/Red progress bar tracking the exact remaining time until the sector flips ownership.
+- Dreadnoughts cannot be destroyed quickly. You will need high Omicron weapons or specialized torpedoes to bring down their boosted shields.
+- If an invasion fleet is not stopped, they will systematically destroy every station in the sector, effectively wiping it off the map.
+</details>
+
+## 🌐 Galactic Politics
+<details>
+<summary><b>Click to expand</b></summary>
+
+Use the new Galactic Politics UI tab to track the status of all known factions.
+
+### ⚙️ Features
+- View all active wars, alliances, and War Heat levels.
+- **Covert Funding:** As a wealthy player, you can secretly fund rebellions or donate credits to a faction's war effort, directly influencing the outcome of the war without firing a shot.
+</details>
+
+## 🚀 Dynamic Territory Expansion
+<details>
+<summary><b>Click to expand</b></summary>
+
+Factions can now actively conquer enemy sectors and permanently expand their borders on the Galaxy Map.
+
+### ⚙️ Mechanics
+- **Background Conquests:** Contested zones have a hidden siege timer. If time runs out and no player intervenes, the station flips ownership mathematically, expanding the faction's borders naturally.
+- **Physical Sieges:** If a player enters a contested zone, a Siege Event is triggered!
+- **Troop Transports:** Three massive, heavily shielded AI transports will warp in and charge the defending station. If they survive the station's point-defense for 60 seconds at close range, they physically board and capture the station!
+</details>
+
+
+---
+
+## 🔗 Cosmic Series Integration & Audit 3.0 Updates
+<details>
+<summary><b>Click to expand</b></summary>
+
+During the Cosmic Series Final QA Audit (v3.0+), several massive backend systems were standardized across all mods:
+
+### 📖 Cosmic Codex Integration
+All deep lore, stat blocks, and dynamic recipes have been fully integrated into the in-game **Cosmic Codex**. You no longer need to tab out of the game to read these features; they will natively update and unlock inside your Codex UI as you progress!
+
+### 🔒 Network Safety & Anti-Cheat
+- **Math.Random Fix:** We systematically replaced all unstable Lua `math.random` calls with Avorion's deterministic `random():getInt()` generation sequence. This guarantees 100% synchronization on Multiplayer Dedicated Servers and prevents cascading desyncs during massive fleet spawns.
+- **Callable Validation:** UI and background scripts have been fully hardened. Malicious clients can no longer spoof "free" remote calls; the server actively verifies execution contexts before processing any requests, sealing multiple Arbitrary Code Execution (ACE) vulnerabilities.
+
+### 🛠️ Vanilla Bug Fixes
+- **Scout Mission Fix:** We patched a massive, long-standing vanilla bug where Scout Missions would completely skip and ignore Faction Headquarters sectors because the native dialogue trees were missing the template definition.
+</details>
+
+
+---
+
+### Diplomacy Thread Safety
+Background diplomacy threads have been fully synchronized with the main Avorion engine, permanently eliminating `EXCEPTION_ACCESS_VIOLATION` server hangs during massive sector relation updates.
+
+### Breaking Planetary Defenses
+If you see a Planetary Shield Generator during an invasion, destroy it immediately! All other stations are invincible until it falls.
+
+## 🌌 Cosmic Vault Synergy
+- **Deep Economy Warfare:** Market collapses and starvation natively trigger desperation invasions via the Cosmic Vault Economy simulation! Factions with 100+ Famine Scores will launch massive assaults on wealthy neighbors to survive.
+- **Weather-Assisted Boarding:** The CosmicVaultWeather API allows players to utilize weather events for sieges. If a DarkMatterFog or IonStorm hits a sector, the defending station's boarding defense multiplier is slashed by 50%!
+- **Commodore Siege Leadership:** If you are defending an allied faction's sector during a siege and ultimately fail, parking a ship with a Commodore captain in the sector will reduce the economic Famine penalty inflicted on the defenders.
+
+## Synergy Update
+- **Wartime Propaganda Beacons**: There is a 5% chance for a narrative Cosmic Chronicles beacon to dynamically spawn after a siege resolves, immortalizing the battle.
+- **Inherent Imperialism**: The Eclipse (Ascendancy) faction is now hardcoded as Imperialist and Vengeful. They will relentlessly expand their territory and will absolutely never accept ceasefires.
+- **Wartime Shortages:** The destruction of supply convoys will cause massive shortages in military and medical goods at Trading Posts and Equipment Docks. If you are a trader, you can make billions smuggling these goods to desperate stations!
+- **Weaponized Subspace Tears:** At Critical War Heat, warring factions may detonate experimental subspace weapons, tearing the fabric of space and unleashing localized Rift hazards.
+- **Dynamic Frontline Sieges:** When a war reaches its absolute boiling point, factions will proactively spawn massive siege fleets directly into their rival's occupied sectors, creating dynamic combat hazards outside of normal missions.
+- **Alliance PvP Repercussions:** Be careful who you anger! Triggering a diplomatic incident or destroying civilian convoys will permanently damage relations not just for you, but dynamically spread the consequences to your active Player Alliance.
+- **War Contracts - Subspace Containment:** When a rift tears in a warzone, factions will issue high-paying War Contracts to secure emerged Ancient Tech platforms and contain the anomaly.
