@@ -2,11 +2,6 @@
 
 Welcome to the **Cosmic War** official wiki! This page contains the full, detailed documentation for the faction-conflict simulation module in the **Cosmic** mod series.
 
-**Cosmic War** is designed to:
-
-- Run seamlessly as a standalone module.
-- Synergize with **Cosmic Overhaul** through optional bridge behaviors where available.
-
 ---
 
 ## 📑 Table of Contents
