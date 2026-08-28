@@ -235,12 +235,10 @@ Wars don't just affect stations and dreadnoughts; they displace civilians and cr
 
 ---
 
-## 🔗 Cosmic Series Integration & Audit 3.0 Updates
+## 🔗 Cosmic Series Integration
 
 <details>
 <summary><b>Click to expand</b></summary>
-
-During the Cosmic Series Final QA Audit (v3.0+), several massive backend systems were standardized across all mods:
 
 ### 📖 Cosmic Codex Integration
 
