@@ -428,7 +428,7 @@ Adds a fully featured, interactive intelligence UI tab to the native Player Wind
 
 </details>
 
-### 🆘 7) War Casualties & Events
+### 🆘 16) War Casualties & Events
 
 <details>
 <summary><b>Click to expand details</b></summary>
