@@ -1,6 +1,6 @@
 # ⚔️ 🌌 Cosmic War - Player Guide
 
-![Version](https://img.shields.io/badge/version-4.0.0-6f42c1?style=flat-square)
+![Version](https://img.shields.io/badge/version-4.1.0-6f42c1?style=flat-square)
 ![Avorion](https://img.shields.io/badge/Avorion-2.5.13-2f81f7?style=flat-square)
 
 Welcome to **Cosmic War**! This guide covers War Heat, faction traits, mercenary contracts, invasions, and everything else you'll run into while the galaxy tears itself apart. Current release: **v4.0.0**.
