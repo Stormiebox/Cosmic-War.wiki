@@ -1,6 +1,6 @@
 # ⚙️ Cosmic War - Technical Wiki
 
-![Version](https://img.shields.io/badge/version-4.0.0-6f42c1?style=flat-square)
+![Version](https://img.shields.io/badge/version-4.1.0-6f42c1?style=flat-square)
 ![Avorion](https://img.shields.io/badge/Avorion-2.5.13-2f81f7?style=flat-square)
 
 Full technical reference for **Cosmic War**, the faction-conflict simulation module in the **Cosmic** mod series. Current release: **v4.0.0**.
